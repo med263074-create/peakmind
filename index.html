@@ -13,22 +13,35 @@
 <body>
 
   <!-- NAVBAR -->
-  <nav>
-    <a href="index.html" class="logo">⚡ PeakMind</a>
-    <ul>
-      <li><a href="index.html">Home</a></li>
-      <li><a href="math.html">Math</a></li>
-      <li><a href="fitness.html">Fitness</a></li>
-      <li><a href="discipline.html">Discipline</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
+<nav>
+  <a href="index.html" class="logo">⚡ PeakMind</a>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="subjects.html">Subjects</a></li>
+    <li><a href="fitness.html">Fitness</a></li>
+    <li><a href="discipline.html">Discipline</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div style="display:flex; align-items:center; gap:15px;">
+    <button class="search-toggle">🔍</button>
     <div class="hamburger">
       <span></span>
       <span></span>
       <span></span>
     </div>
-  </nav>
+  </div>
+</nav>
+
+<!-- SEARCH BOX -->
+<div class="search-box">
+  <input
+    type="text"
+    class="search-input"
+    placeholder="Search PeakMind..."
+  />
+  <div class="search-results"></div>
+</div>
 
   <!-- HERO -->
   <section class="hero">

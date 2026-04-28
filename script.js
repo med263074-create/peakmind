@@ -6,7 +6,8 @@ document.body.prepend(progressBar);
 window.addEventListener('scroll', () => {
   const scrollTop = window.scrollY;
   const docHeight =
-    document.documentElement.scrollHeight - window.innerHeight;
+    document.documentElement.scrollHeight -
+    window.innerHeight;
   const progress = (scrollTop / docHeight) * 100;
   progressBar.style.width = progress + '%';
 });
@@ -61,7 +62,6 @@ document.querySelectorAll(
 function animateCounter(el, target, duration = 2000) {
   let start = 0;
   const increment = target / (duration / 16);
-
   const timer = setInterval(() => {
     start += increment;
     if (start >= target) {
@@ -105,9 +105,191 @@ if (form) {
   });
 }
 
+// ===== NEWSLETTER FORM =====
+const newsletterForm = document.querySelector(
+  '.newsletter-form'
+);
+const newsletterSuccess = document.querySelector(
+  '.newsletter-success'
+);
+
+if (newsletterForm) {
+  newsletterForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    newsletterForm.style.display = 'none';
+    if (newsletterSuccess) {
+      newsletterSuccess.style.display = 'block';
+    }
+  });
+}
+
+// ===== DARK LIGHT MODE =====
+const themeToggle = document.createElement('button');
+themeToggle.className = 'theme-toggle';
+themeToggle.innerHTML = '☀️';
+themeToggle.title = 'Toggle Light/Dark Mode';
+document.body.appendChild(themeToggle);
+
+let isDark = true;
+
+themeToggle.addEventListener('click', () => {
+  isDark = !isDark;
+  document.body.classList.toggle('light-mode');
+  themeToggle.innerHTML = isDark ? '☀️' : '🌙';
+  localStorage.setItem(
+    'theme',
+    isDark ? 'dark' : 'light'
+  );
+});
+
+// Load saved theme
+const savedTheme = localStorage.getItem('theme');
+if (savedTheme === 'light') {
+  document.body.classList.add('light-mode');
+  themeToggle.innerHTML = '🌙';
+  isDark = false;
+}
+
+// ===== SEARCH FUNCTION =====
+const searchToggle = document.querySelector(
+  '.search-toggle'
+);
+const searchBox = document.querySelector('.search-box');
+const searchInput = document.querySelector(
+  '.search-input'
+);
+const searchResults = document.querySelector(
+  '.search-results'
+);
+
+const pages = [
+  {
+    title: 'Math Mastery',
+    desc: 'Learn how to study math effectively',
+    url: 'math.html',
+    icon: '📐',
+  },
+  {
+    title: 'Student Fitness',
+    desc: 'Workouts and fitness for students',
+    url: 'fitness.html',
+    icon: '🏋️',
+  },
+  {
+    title: 'Discipline & Focus',
+    desc: 'Build habits and manage your time',
+    url: 'discipline.html',
+    icon: '⏰',
+  },
+  {
+    title: 'Physics',
+    desc: 'Understand physics concepts easily',
+    url: 'physics.html',
+    icon: '⚛️',
+  },
+  {
+    title: 'Chemistry',
+    desc: 'Master chemistry step by step',
+    url: 'chemistry.html',
+    icon: '🧪',
+  },
+  {
+    title: 'Biology',
+    desc: 'Learn biology the smart way',
+    url: 'biology.html',
+    icon: '🧬',
+  },
+  {
+    title: 'History',
+    desc: 'Understand and remember history',
+    url: 'history.html',
+    icon: '📜',
+  },
+  {
+    title: 'English',
+    desc: 'Improve your English and writing',
+    url: 'english.html',
+    icon: '📝',
+  },
+  {
+    title: 'About Me',
+    desc: 'The story behind PeakMind',
+    url: 'about.html',
+    icon: '👤',
+  },
+  {
+    title: 'Contact',
+    desc: 'Get in touch with me',
+    url: 'contact.html',
+    icon: '✉️',
+  },
+];
+
+if (searchToggle) {
+  searchToggle.addEventListener('click', () => {
+    searchBox.classList.toggle('open');
+    if (searchBox.classList.contains('open')) {
+      searchInput.focus();
+    }
+  });
+}
+
+if (searchInput) {
+  searchInput.addEventListener('input', () => {
+    const query = searchInput.value.toLowerCase();
+
+    if (query.length < 2) {
+      searchResults.innerHTML = '';
+      searchResults.style.display = 'none';
+      return;
+    }
+
+    const filtered = pages.filter(
+      (p) =>
+        p.title.toLowerCase().includes(query) ||
+        p.desc.toLowerCase().includes(query)
+    );
+
+    if (filtered.length === 0) {
+      searchResults.innerHTML =
+        '<p class="no-results">No results found.</p>';
+      searchResults.style.display = 'block';
+      return;
+    }
+
+    searchResults.innerHTML = filtered
+      .map(
+        (p) => `
+      <a href="${p.url}" class="search-result-item">
+        <span class="sr-icon">${p.icon}</span>
+        <div>
+          <strong>${p.title}</strong>
+          <p>${p.desc}</p>
+        </div>
+      </a>
+    `
+      )
+      .join('');
+
+    searchResults.style.display = 'block';
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!searchBox.contains(e.target) &&
+        e.target !== searchToggle) {
+      searchBox.classList.remove('open');
+      searchResults.style.display = 'none';
+    }
+  });
+}
+
 // ===== ACTIVE NAV LINK =====
-const navLinks = document.querySelectorAll('nav ul li a');
-const currentPage = window.location.pathname.split('/').pop();
+const navLinks = document.querySelectorAll(
+  'nav ul li a'
+);
+const currentPage = window.location.pathname
+  .split('/')
+  .pop();
 
 navLinks.forEach((link) => {
   const linkPage = link.getAttribute('href');
@@ -117,4 +299,37 @@ navLinks.forEach((link) => {
   ) {
     link.style.color = '#f0a500';
   }
+});
+
+// ===== READING TIME =====
+const article = document.querySelector('.article');
+const readingTimeEl = document.querySelector(
+  '.reading-time'
+);
+
+if (article && readingTimeEl) {
+  const text = article.innerText;
+  const words = text.split(' ').length;
+  const minutes = Math.ceil(words / 200);
+  readingTimeEl.textContent =
+    `${minutes} min read`;
+}
+
+// ===== COPY CODE BUTTON =====
+document.querySelectorAll('pre').forEach((pre) => {
+  const btn = document.createElement('button');
+  btn.className = 'copy-btn';
+  btn.textContent = 'Copy';
+  pre.style.position = 'relative';
+  pre.appendChild(btn);
+
+  btn.addEventListener('click', () => {
+    navigator.clipboard.writeText(
+      pre.textContent.replace('Copy', '')
+    );
+    btn.textContent = 'Copied!';
+    setTimeout(() => {
+      btn.textContent = 'Copy';
+    }, 2000);
+  });
 });
