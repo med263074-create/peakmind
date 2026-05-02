@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Study Timer – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="timer-page">
+
+    <h1 class="fade-up">⏱️ Study Timer</h1>
+    <p class="timer-sub fade-up">
+      Use the Pomodoro technique to study smarter.
+      25 minutes focus. 5 minutes rest.
+    </p>
+
+    <!-- MODE SELECTOR -->
+    <div class="timer-modes fade-up">
+      <button class="mode-btn active"
+        data-time="1500" data-label="Focus Time">
+        🎯 Focus (25 min)
+      </button>
+      <button class="mode-btn"
+        data-time="300" data-label="Short Break">
+        ☕ Short Break (5 min)
+      </button>
+      <button class="mode-btn"
+        data-time="900" data-label="Long Break">
+        🛌 Long Break (15 min)
+      </button>
+    </div>
+
+    <!-- TIMER DISPLAY -->
+    <div class="timer-display fade-up">
+      <span class="timer-time" id="timer-display">
+        25:00
+      </span>
+      <span class="timer-label" id="timer-mode-label">
+        Focus Time
+      </span>
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="timer-controls fade-up">
+      <button class="timer-btn start" id="start-btn">
+        ▶ Start
+      </button>
+      <button class="timer-btn pause" id="pause-btn"
+        style="display:none;">
+        ⏸ Pause
+      </button>
+      <button class="timer-btn reset" id="reset-btn">
+        ↺ Reset
+      </button>
+    </div>
+
+    <!-- SESSIONS -->
+    <p style="color:#888;font-size:13px;
+      text-align:center;margin-bottom:15px;">
+      SESSION PROGRESS
+    </p>
+    <div class="timer-sessions fade-up" id="sessions">
+      <div class="session-dot"></div>
+      <div class="session-dot"></div>
+      <div class="session-dot"></div>
+      <div class="session-dot"></div>
+    </div>
+
+    <!-- STATS -->
+    <div class="timer-stats fade-up">
+      <div class="timer-stat">
+        <span class="ts-number" id="sessions-done">0</span>
+        <span class="ts-label">Sessions Done</span>
+      </div>
+      <div class="timer-stat">
+        <span class="ts-number" id="minutes-studied">0</span>
+        <span class="ts-label">Minutes Studied</span>
+      </div>
+      <div class="timer-stat">
+        <span class="ts-number" id="breaks-taken">0</span>
+        <span class="ts-label">Breaks Taken</span>
+      </div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="tip-box fade-up" style="margin-top:50px;">
+      <p id="study-tip">
+        💡 During focus sessions: Put your phone
+        in another room. Close all social media.
+        Only study. 25 minutes of pure focus.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

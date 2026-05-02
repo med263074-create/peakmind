@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="quiz-page">
+
+    <h1 class="fade-up">🧠 Quiz Yourself</h1>
+    <p class="quiz-intro fade-up">
+      Test your knowledge across all subjects.
+      Learn from every answer.
+    </p>
+
+    <!-- SUBJECT SELECTOR -->
+    <div class="subject-selector fade-up"
+      id="subject-selector">
+      <button class="subject-select-btn selected"
+        data-subject="all">
+        <span class="ss-icon">🌍</span>
+        All Subjects
+      </button>
+      <button class="subject-select-btn"
+        data-subject="math">
+        <span class="ss-icon">📐</span>
+        Mathematics
+      </button>
+      <button class="subject-select-btn"
+        data-subject="science">
+        <span class="ss-icon">🔬</span>
+        Sciences
+      </button>
+      <button class="subject-select-btn"
+        data-subject="technology">
+        <span class="ss-icon">💻</span>
+        Technology
+      </button>
+      <button class="subject-select-btn"
+        data-subject="humanities">
+        <span class="ss-icon">📜</span>
+        Humanities
+      </button>
+      <button class="subject-select-btn"
+        data-subject="language">
+        <span class="ss-icon">🌍</span>
+        Languages
+      </button>
+    </div>
+
+    <!-- START BUTTON -->
+    <button class="start-quiz-btn fade-up"
+      id="start-quiz-btn">
+      🚀 Start Quiz
+    </button>
+
+    <!-- QUIZ CONTAINER -->
+    <div class="quiz-container" id="quiz-container">
+
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill"
+          id="quiz-progress"></div>
+      </div>
+
+      <div class="quiz-info">
+        <span class="quiz-number"
+          id="question-number">
+          Question 1 of 10
+        </span>
+        <span class="quiz-score-display"
+          id="score-display">
+          Score: 0
+        </span>
+      </div>
+
+      <div class="question-card">
+        <span class="question-subject"
+          id="question-subject">Mathematics</span>
+        <p class="question-text"
+          id="question-text">
+          Loading question...
+        </p>
+        <div class="options-grid"
+          id="options-grid">
+        </div>
+        <div class="quiz-explanation"
+          id="quiz-explanation">
+          <p id="explanation-text"></p>
+        </div>
+      </div>
+
+      <button class="next-btn" id="next-btn">
+        Next Question →
+      </button>
+
+    </div>
+
+    <!-- RESULTS -->
+    <div class="quiz-results" id="quiz-results">
+      <span class="result-icon"
+        id="result-icon">🏆</span>
+      <span class="result-score"
+        id="result-score">0/10</span>
+      <p class="result-message"
+        id="result-message">
+        Great job!
+      </p>
+      <p class="result-sub"
+        id="result-sub">
+        Keep practicing to improve.
+      </p>
+      <div class="result-stats">
+        <div class="result-stat">
+          <span class="rs-number"
+            id="correct-count">0</span>
+          <span class="rs-label">Correct</span>
+        </div>
+        <div class="result-stat">
+          <span class="rs-number"
+            id="wrong-count">0</span>
+          <span class="rs-label">Wrong</span>
+        </div>
+        <div class="result-stat">
+          <span class="rs-number"
+            id="accuracy">0%</span>
+          <span class="rs-label">Accuracy</span>
+        </div>
+      </div>
+      <button class="retry-btn"
+        onclick="restartQuiz()">
+        🔄 Try Again
+      </button>
+      <a href="subjects.html"
+        class="retry-btn secondary">
+        📚 Study More
+      </a>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

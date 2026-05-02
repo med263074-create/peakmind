@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Study Tips – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>💡 Study Tips Generator</h1>
+    <p>
+      Get instant study tips for any subject.
+      Based on proven learning science.
+    </p>
+  </div>
+
+  <!-- TIPS CONTAINER -->
+  <div style="max-width:700px;margin:80px auto;
+    padding:0 30px;">
+
+    <!-- CATEGORY BUTTONS -->
+    <div class="tips-container">
+
+      <div style="display:flex;gap:12px;
+        justify-content:center;flex-wrap:wrap;
+        margin-bottom:40px;">
+        <button class="filter-btn tip-cat-btn active"
+          data-category="general">
+          🌍 General
+        </button>
+        <button class="filter-btn tip-cat-btn"
+          data-category="math">
+          📐 Math
+        </button>
+        <button class="filter-btn tip-cat-btn"
+          data-category="science">
+          🔬 Science
+        </button>
+        <button class="filter-btn tip-cat-btn"
+          data-category="exam">
+          📝 Exams
+        </button>
+      </div>
+
+      <!-- TIP DISPLAY -->
+      <div style="
+        background:rgba(26,26,26,0.9);
+        border:2px solid rgba(240,165,0,0.2);
+        border-radius:24px;
+        padding:50px 40px;
+        text-align:center;
+        margin-bottom:30px;
+        min-height:200px;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        gap:20px;">
+
+        <span style="font-size:48px;">💡</span>
+
+        <p class="current-tip" style="
+          font-size:20px;
+          color:#ffffff;
+          font-weight:600;
+          line-height:1.6;
+          max-width:500px;
+          transition:opacity 0.3s;">
+          Loading tip...
+        </p>
+
+        <span class="tip-counter" style="
+          font-size:13px;
+          color:#888888;">
+          1 / 8
+        </span>
+
+      </div>
+
+      <!-- CONTROLS -->
+      <div style="display:flex;gap:12px;
+        justify-content:center;flex-wrap:wrap;">
+        <button id="prev-tip-btn"
+          class="filter-btn">
+          ← Previous
+        </button>
+        <button id="random-tip-btn"
+          class="filter-btn active">
+          🎲 Random Tip
+        </button>
+        <button id="next-tip-btn"
+          class="filter-btn">
+          Next →
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="tips.html">Study Tips</a></li>
+          <li><a href="notes.html">Notes</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Study Music – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="music-page">
+
+    <h1 class="fade-up">🎵 Study Music</h1>
+    <p class="music-sub fade-up">
+      Boost your focus with curated study music.
+      Links open on YouTube for free.
+    </p>
+
+    <!-- PLAYER -->
+    <div class="music-player fade-up">
+
+      <!-- VISUALIZER -->
+      <div class="music-visualizer">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <div class="music-title">Lo-Fi Study Beats</div>
+      <div class="music-artist">Study Music</div>
+
+      <!-- PROGRESS -->
+      <div class="music-progress">
+        <span class="music-time">0:00</span>
+        <div class="progress-track">
+          <div class="progress-fill"></div>
+        </div>
+        <span class="music-time">∞</span>
+      </div>
+
+      <!-- CONTROLS -->
+      <div class="music-controls">
+        <button class="music-btn" id="prev-btn">⏮</button>
+        <button class="music-btn play-pause"
+          id="play-btn">▶</button>
+        <button class="music-btn" id="next-btn">⏭</button>
+      </div>
+
+      <!-- VOLUME -->
+      <div class="volume-control">
+        <span>🔈</span>
+        <input type="range" class="volume-slider"
+          min="0" max="100" value="70"/>
+        <span>🔊</span>
+      </div>
+
+    </div>
+
+    <!-- CATEGORY FILTER -->
+    <div class="music-categories fade-up">
+      <button class="music-cat-btn active"
+        data-cat="all">All</button>
+      <button class="music-cat-btn"
+        data-cat="Lo-Fi">Lo-Fi</button>
+      <button class="music-cat-btn"
+        data-cat="Focus">Focus</button>
+      <button class="music-cat-btn"
+        data-cat="Classical">Classical</button>
+      <button class="music-cat-btn"
+        data-cat="Nature">Nature</button>
+      <button class="music-cat-btn"
+        data-cat="Ambient">Ambient</button>
+    </div>
+
+    <!-- PLAYLIST -->
+    <div class="music-playlist fade-up"></div>
+
+    <!-- TIP -->
+    <div class="tip-box fade-up"
+      style="margin-top:30px;">
+      <p>
+        💡 Studies show that instrumental music
+        improves focus and memory during studying.
+        Avoid music with lyrics when doing
+        reading or writing tasks.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="music.html">Study Music</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="notes.html">Notes</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

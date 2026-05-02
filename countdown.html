@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Exam Countdown – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="countdown-page">
+
+    <h1 class="fade-up">⏰ Exam Countdown</h1>
+    <p class="countdown-sub fade-up">
+      Track how many days until your exams.
+      Stay prepared. Stay ahead.
+    </p>
+
+    <!-- COUNTDOWN DISPLAY -->
+    <div class="countdown-display fade-up">
+      <div class="countdown-unit">
+        <span class="countdown-number"
+          id="cd-days">00</span>
+        <div class="countdown-unit-label">Days</div>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number"
+          id="cd-hours">00</span>
+        <div class="countdown-unit-label">Hours</div>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number"
+          id="cd-mins">00</span>
+        <div class="countdown-unit-label">Minutes</div>
+      </div>
+      <div class="countdown-unit">
+        <span class="countdown-number"
+          id="cd-secs">00</span>
+        <div class="countdown-unit-label">Seconds</div>
+      </div>
+    </div>
+
+    <!-- EXAM LIST -->
+    <div class="exam-list fade-up"></div>
+
+    <!-- ADD EXAM -->
+    <form class="add-exam-form fade-up">
+      <h3>➕ Add New Exam</h3>
+      <div class="exam-form-grid">
+        <input
+          type="text"
+          id="exam-name"
+          class="exam-input"
+          placeholder="Exam name (e.g. Math Final)"
+          required
+        />
+        <input
+          type="date"
+          id="exam-date"
+          class="exam-input"
+          required
+        />
+        <input
+          type="text"
+          id="exam-icon"
+          class="exam-input"
+          placeholder="Icon emoji (e.g. 📐)"
+        />
+        <div></div>
+      </div>
+      <button type="submit" class="add-exam-btn">
+        Add Exam to Countdown
+      </button>
+    </form>
+
+    <div class="tip-box fade-up"
+      style="margin-top:40px;">
+      <p>
+        💡 Start studying at least 2 weeks
+        before any major exam.
+        Use the Pomodoro timer for focused sessions.
+      </p>
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="countdown.html">Countdown</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

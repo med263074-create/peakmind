@@ -333,3 +333,151 @@ document.querySelectorAll('pre').forEach((pre) => {
     }, 2000);
   });
 });
+// ===== PARTICLES =====
+function createParticles() {
+  const container = document.querySelector('.particles');
+  if (!container) return;
+
+  for (let i = 0; i < 30; i++) {
+    const particle = document.createElement('div');
+    particle.className = 'particle';
+
+    const size = Math.random() * 4 + 2;
+    const left = Math.random() * 100;
+    const duration = Math.random() * 15 + 10;
+    const delay = Math.random() * 10;
+
+    particle.style.cssText = `
+      width: ${size}px;
+      height: ${size}px;
+      left: ${left}%;
+      animation-duration: ${duration}s;
+      animation-delay: -${delay}s;
+      opacity: ${Math.random() * 0.5 + 0.1};
+    `;
+
+    container.appendChild(particle);
+  }
+}
+
+createParticles();
+
+// ===== SUBJECT FILTER =====
+const filterBtns = document.querySelectorAll('.filter-btn');
+const subjectCards = document.querySelectorAll(
+  '.subject-card-new'
+);
+const categorySections = document.querySelectorAll(
+  '.category-section'
+);
+const searchCountEl = document.querySelector('.search-count');
+
+filterBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach((b) => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const filter = btn.dataset.filter;
+    let visibleCount = 0;
+
+    if (filter === 'all') {
+      categorySections.forEach((section) => {
+        section.style.display = 'block';
+      });
+      subjectCards.forEach((card) => {
+        card.style.display = 'flex';
+        visibleCount++;
+      });
+    } else {
+      categorySections.forEach((section) => {
+        const cat = section.dataset.category;
+        if (cat === filter) {
+          section.style.display = 'block';
+        } else {
+          section.style.display = 'none';
+        }
+      });
+
+      subjectCards.forEach((card) => {
+        if (card.dataset.category === filter) {
+          card.style.display = 'flex';
+          visibleCount++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    if (searchCountEl) {
+      searchCountEl.textContent =
+        `Showing ${visibleCount} subjects`;
+    }
+  });
+});
+
+// ===== SUBJECT SEARCH =====
+const subjectSearch = document.querySelector(
+  '.subjects-search-input'
+);
+
+if (subjectSearch) {
+  subjectSearch.addEventListener('input', () => {
+    const query = subjectSearch.value.toLowerCase();
+    let visibleCount = 0;
+
+    subjectCards.forEach((card) => {
+      const name = card.querySelector(
+        '.card-name'
+      )?.textContent.toLowerCase();
+      const desc = card.querySelector(
+        '.card-desc'
+      )?.textContent.toLowerCase();
+
+      if (
+        name?.includes(query) ||
+        desc?.includes(query)
+      ) {
+        card.style.display = 'flex';
+        visibleCount++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+
+    categorySections.forEach((section) => {
+      const visibleInSection =
+        section.querySelectorAll(
+          '.subject-card-new[style*="flex"]'
+        ).length;
+      section.style.display =
+        visibleInSection > 0 ? 'block' : 'none';
+    });
+
+    if (searchCountEl) {
+      searchCountEl.textContent =
+        `Showing ${visibleCount} subjects`;
+    }
+  });
+}
+
+// ===== VIEW TOGGLE =====
+const viewBtns = document.querySelectorAll('.view-btn');
+const subjectsGrids = document.querySelectorAll(
+  '.subjects-grid'
+);
+
+viewBtns.forEach((btn) => {
+  btn.addEventListener('click', () => {
+    viewBtns.forEach((b) => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const view = btn.dataset.view;
+    subjectsGrids.forEach((grid) => {
+      if (view === 'list') {
+        grid.classList.add('list-view');
+      } else {
+        grid.classList.remove('list-view');
+      }
+    });
+  });
+});

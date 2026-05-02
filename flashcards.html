@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Flashcards – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="flashcard-page">
+
+    <h1 class="fade-up">🃏 Flashcards</h1>
+    <p class="flashcard-sub fade-up">
+      Click the card to reveal the answer.
+      Master key concepts with spaced repetition.
+    </p>
+
+    <!-- SUBJECT SELECTOR -->
+    <div class="fc-subject-selector fade-up">
+      <button class="fc-subject-btn active"
+        data-deck="math">📐 Math</button>
+      <button class="fc-subject-btn"
+        data-deck="science">🔬 Science</button>
+      <button class="fc-subject-btn"
+        data-deck="history">📜 History</button>
+      <button class="fc-subject-btn"
+        data-deck="biology">🧬 Biology</button>
+      <button class="fc-subject-btn"
+        data-deck="chemistry">🧪 Chemistry</button>
+      <button class="fc-subject-btn"
+        data-deck="physics">⚛️ Physics</button>
+    </div>
+
+    <!-- FLASHCARD -->
+    <div class="flashcard-wrapper fade-up"
+      id="card-wrapper">
+      <div class="flashcard" id="flashcard">
+        <div class="flashcard-front">
+          <span class="card-side-label">QUESTION</span>
+          <p class="card-question" id="card-question">
+            Click to load flashcards
+          </p>
+        </div>
+        <div class="flashcard-back">
+          <span class="card-side-label">ANSWER</span>
+          <p class="card-answer" id="card-answer">
+            Answer appears here
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <p class="flip-hint fade-up">
+      👆 Click card to flip
+    </p>
+
+    <!-- PROGRESS DOTS -->
+    <div class="flashcard-progress fade-up"
+      id="card-dots">
+    </div>
+
+    <!-- CONTROLS -->
+    <div class="flashcard-controls fade-up">
+      <button class="fc-btn review"
+        id="review-btn">
+        ↩ Review Again
+      </button>
+      <button class="fc-btn knew-it"
+        id="knew-btn">
+        ✓ Got It!
+      </button>
+      <button class="fc-btn next"
+        id="next-card-btn">
+        Next →
+      </button>
+    </div>
+
+    <!-- PROGRESS INFO -->
+    <div class="tip-box fade-up"
+      style="margin-top:30px;">
+      <p id="fc-tip">
+        💡 Tip: Say the answer OUT LOUD
+        before flipping the card.
+        This dramatically improves retention.
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

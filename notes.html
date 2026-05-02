@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>My Notes – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="notes-page">
+
+    <h1 class="fade-up">📓 My Notes</h1>
+    <p class="notes-sub fade-up">
+      Take notes, organize your thoughts,
+      and review them anytime. Saved in your browser.
+    </p>
+
+    <div class="notes-layout fade-up">
+
+      <!-- SIDEBAR -->
+      <div class="notes-sidebar">
+        <h3>📁 My Notes</h3>
+        <button class="new-note-btn"
+          id="new-note-btn">
+          + New Note
+        </button>
+        <div class="notes-list" id="notes-list">
+          <!-- Notes appear here -->
+        </div>
+      </div>
+
+      <!-- EDITOR -->
+      <div class="notes-editor">
+        <input
+          type="text"
+          class="note-title-input"
+          id="note-title"
+          placeholder="Note title..."
+        />
+        <div class="note-toolbar">
+          <button class="toolbar-btn"
+            data-format="bold">
+            <strong>B</strong>
+          </button>
+          <button class="toolbar-btn"
+            data-format="heading">
+            H
+          </button>
+          <button class="toolbar-btn"
+            data-format="list">
+            ☰ List
+          </button>
+          <button class="toolbar-btn"
+            data-format="tip">
+            💡 Tip Box
+          </button>
+          <button class="toolbar-btn"
+            data-format="divider">
+            — Divider
+          </button>
+        </div>
+        <textarea
+          class="note-content-input"
+          id="note-content"
+          placeholder="Start writing your notes here...
+
+Tips for great notes:
+• Use bullet points for lists
+• Write in your own words
+• Add examples
+• Review within 24 hours"
+        ></textarea>
+        <div class="notes-actions">
+          <button class="save-note-btn"
+            id="save-note-btn">
+            💾 Save Note
+          </button>
+          <button class="delete-note-btn"
+            id="delete-note-btn">
+            🗑 Delete
+          </button>
+          <div class="note-saved-msg"
+            id="save-msg">
+            ✅ Note saved!
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

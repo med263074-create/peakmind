@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Login – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+
+  <div class="auth-bg"></div>
+  <div class="auth-grid-bg"></div>
+
+  <div class="auth-page">
+    <div class="auth-card fade-up">
+
+      <div class="auth-logo">
+        <a href="index.html">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+
+      <h2 class="auth-title">Welcome Back</h2>
+      <p class="auth-sub">
+        Login to continue your learning journey.
+      </p>
+
+      <div class="auth-error" id="auth-error"></div>
+
+      <form class="auth-form">
+
+        <div class="auth-field">
+          <label>Email Address</label>
+          <div class="auth-input-wrapper">
+            <span class="auth-input-icon">📧</span>
+            <input
+              type="email"
+              id="login-email"
+              class="auth-input"
+              placeholder="your@email.com"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="auth-field">
+          <label>Password</label>
+          <div class="auth-input-wrapper">
+            <span class="auth-input-icon">🔒</span>
+            <input
+              type="password"
+              id="login-password"
+              class="auth-input"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="remember-row">
+          <label class="remember-check">
+            <input type="checkbox" />
+            <span>Remember me</span>
+          </label>
+          <a href="#" class="forgot-link">
+            Forgot password?
+          </a>
+        </div>
+
+        <button type="submit" class="auth-submit">
+          Login to PeakMind →
+        </button>
+
+      </form>
+
+      <div class="auth-divider">
+        <span>or</span>
+      </div>
+
+      <div class="auth-link">
+        Don't have an account?
+        <a href="register.html">Create one free →</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

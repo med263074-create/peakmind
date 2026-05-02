@@ -4,11 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport"
     content="width=device-width, initial-scale=1.0"/>
+  <meta name="description"
+    content="All school subjects in one place.
+    Free study guides for every student." />
   <title>All Subjects – PeakMind</title>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="subjects.css" />
   <link rel="stylesheet" href="animations.css" />
 </head>
 <body>
+
+  <!-- PARTICLES -->
+  <div class="particles"></div>
 
   <!-- NAVBAR -->
   <nav>
@@ -41,116 +48,938 @@
     <div class="search-results"></div>
   </div>
 
-  <!-- PAGE HEADER -->
-  <div class="page-header">
-    <h1>📚 All Subjects</h1>
+  <!-- HERO -->
+  <div class="subjects-hero">
+    <h1>All Subjects</h1>
     <p>
-      Choose your subject and start learning today.
-      Everything is free.
+      Every school subject. Free study guides.
+      Built for students who want to excel.
     </p>
+    <div class="subjects-count">
+      📚 32 Subjects Covered
+    </div>
   </div>
 
-  <!-- SUBJECTS -->
-  <div class="subjects-page">
+  <!-- SEARCH -->
+  <div class="subjects-search">
+    <span class="subjects-search-icon">🔍</span>
+    <input
+      type="text"
+      class="subjects-search-input"
+      placeholder="Search any subject..."
+    />
+    <p class="search-count">Showing 32 subjects</p>
+  </div>
 
+  <!-- STATS -->
+  <div class="subjects-stats">
+    <div class="subjects-stat">
+      <span class="s-number counter" data-target="32">0</span>
+      <span class="s-label">Subjects</span>
+    </div>
+    <div class="subjects-stat">
+      <span class="s-number counter" data-target="8">0</span>
+      <span class="s-label">Categories</span>
+    </div>
+    <div class="subjects-stat">
+      <span class="s-number counter" data-target="50">0</span>
+      <span class="s-label">Articles</span>
+    </div>
+    <div class="subjects-stat">
+      <span class="s-number counter" data-target="0">0</span>
+      <span class="s-label">Cost</span>
+    </div>
+  </div>
+
+  <!-- FILTERS -->
+  <div class="filter-section">
+    <p class="filter-title">Filter by Category</p>
+    <div class="filter-buttons">
+      <button
+        class="filter-btn active"
+        data-filter="all">
+        🌍 All Subjects
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="math">
+        📐 Mathematics
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="science">
+        🔬 Sciences
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="technology">
+        💻 Technology
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="humanities">
+        📜 Humanities
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="language">
+        🌍 Languages
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="arts">
+        🎨 Arts
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="business">
+        💰 Business
+      </button>
+      <button
+        class="filter-btn"
+        data-filter="health">
+        🏃 Health
+      </button>
+    </div>
+  </div>
+
+  <!-- VIEW TOGGLE -->
+  <div class="view-toggle">
+    <button class="view-btn active" data-view="grid">
+      ⊞
+    </button>
+    <button class="view-btn" data-view="list">
+      ☰
+    </button>
+  </div>
+
+  <!-- ==================== -->
+  <!-- MATHEMATICS CATEGORY -->
+  <!-- ==================== -->
+  <div class="category-section"
+    data-category="math">
+    <div class="category-header">
+      <span class="c-icon">📐</span>
+      <h2 class="cat-math">Mathematics</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
     <div class="subjects-grid">
 
-      <a href="math.html" class="subject-card fade-up">
-        <span class="s-icon">📐</span>
-        <h3>Mathematics</h3>
-        <p>
-          Algebra, geometry, equations,
-          and exam strategies.
-        </p>
-        <span class="s-tag">Core Subject</span>
+      <a href="math.html"
+        class="subject-card-new fade-up"
+        data-category="math"
+        style="--card-color: #f0a500;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📐</span>
+        <div class="card-info">
+          <span class="card-name">Pure Mathematics</span>
+          <span class="card-desc">
+            Algebra, equations, and number theory
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
+      <a href="statistics.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="math"
+        style="--card-color: #f0a500;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📊</span>
+        <div class="card-info">
+          <span class="card-name">Statistics</span>
+          <span class="card-desc">
+            Data, probability, and analysis
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="calculus.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="math"
+        style="--card-color: #f0a500;">
+        <div class="card-glow"></div>
+        <span class="card-icon">∫</span>
+        <div class="card-info">
+          <span class="card-name">Calculus</span>
+          <span class="card-desc">
+            Derivatives, integrals, and limits
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="geometry.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="math"
+        style="--card-color: #f0a500;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📏</span>
+        <div class="card-info">
+          <span class="card-name">Geometry</span>
+          <span class="card-desc">
+            Shapes, angles, and spatial reasoning
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ================= -->
+  <!-- SCIENCE CATEGORY  -->
+  <!-- ================= -->
+  <div class="category-section"
+    data-category="science">
+    <div class="category-header">
+      <span class="c-icon">🔬</span>
+      <h2 class="cat-science">Sciences</h2>
+      <span class="c-count">5 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
       <a href="physics.html"
-        class="subject-card fade-up delay-1">
-        <span class="s-icon">⚛️</span>
-        <h3>Physics</h3>
-        <p>
-          Forces, motion, energy,
-          and the laws of the universe.
-        </p>
-        <span class="s-tag">Science</span>
+        class="subject-card-new fade-up"
+        data-category="science"
+        style="--card-color: #00d4ff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">⚛️</span>
+        <div class="card-info">
+          <span class="card-name">Physics</span>
+          <span class="card-desc">
+            Forces, motion, and energy
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
       <a href="chemistry.html"
-        class="subject-card fade-up delay-2">
-        <span class="s-icon">🧪</span>
-        <h3>Chemistry</h3>
-        <p>
-          Elements, reactions, bonds,
-          and the periodic table.
-        </p>
-        <span class="s-tag">Science</span>
+        class="subject-card-new fade-up delay-1"
+        data-category="science"
+        style="--card-color: #00d4ff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🧪</span>
+        <div class="card-info">
+          <span class="card-name">Chemistry</span>
+          <span class="card-desc">
+            Elements, bonds, and reactions
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
       <a href="biology.html"
-        class="subject-card fade-up delay-1">
-        <span class="s-icon">🧬</span>
-        <h3>Biology</h3>
-        <p>
-          Cells, organisms, systems,
-          and life processes.
-        </p>
-        <span class="s-tag">Science</span>
+        class="subject-card-new fade-up delay-2"
+        data-category="science"
+        style="--card-color: #00d4ff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🧬</span>
+        <div class="card-info">
+          <span class="card-name">Biology</span>
+          <span class="card-desc">
+            Cells, organisms, and life
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
+
+      <a href="environmental.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="science"
+        style="--card-color: #00d4ff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🌿</span>
+        <div class="card-info">
+          <span class="card-name">Environmental Science</span>
+          <span class="card-desc">
+            Ecosystems and sustainability
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="astronomy.html"
+        class="subject-card-new fade-up delay-4"
+        data-category="science"
+        style="--card-color: #00d4ff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🔭</span>
+        <div class="card-info">
+          <span class="card-name">Astronomy</span>
+          <span class="card-desc">
+            Stars, planets, and the universe
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ====================== -->
+  <!-- TECHNOLOGY CATEGORY    -->
+  <!-- ====================== -->
+  <div class="category-section"
+    data-category="technology">
+    <div class="category-header">
+      <span class="c-icon">💻</span>
+      <h2 class="cat-technology">Technology</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
+      <a href="computerscience.html"
+        class="subject-card-new fade-up"
+        data-category="technology"
+        style="--card-color: #00ff88;">
+        <div class="card-glow"></div>
+        <span class="card-icon">💻</span>
+        <div class="card-info">
+          <span class="card-name">Computer Science</span>
+          <span class="card-desc">
+            Algorithms, data structures, theory
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="programming.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="technology"
+        style="--card-color: #00ff88;">
+        <div class="card-glow"></div>
+        <span class="card-icon">⌨️</span>
+        <div class="card-info">
+          <span class="card-name">Programming</span>
+          <span class="card-desc">
+            Code, logic, and building apps
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="it.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="technology"
+        style="--card-color: #00ff88;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🖥️</span>
+        <div class="card-info">
+          <span class="card-name">Information Technology</span>
+          <span class="card-desc">
+            Networks, systems, and databases
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="robotics.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="technology"
+        style="--card-color: #00ff88;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🤖</span>
+        <div class="card-info">
+          <span class="card-name">Robotics</span>
+          <span class="card-desc">
+            Automation, AI, and engineering
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ==================== -->
+  <!-- HUMANITIES CATEGORY  -->
+  <!-- ==================== -->
+  <div class="category-section"
+    data-category="humanities">
+    <div class="category-header">
+      <span class="c-icon">📜</span>
+      <h2 class="cat-humanities">Humanities</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
+    <div class="subjects-grid">
 
       <a href="history.html"
-        class="subject-card fade-up delay-2">
-        <span class="s-icon">📜</span>
-        <h3>History</h3>
-        <p>
-          Events, civilizations, wars,
-          and how to remember them all.
-        </p>
-        <span class="s-tag">Humanities</span>
+        class="subject-card-new fade-up"
+        data-category="humanities"
+        style="--card-color: #ff6b6b;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📜</span>
+        <div class="card-info">
+          <span class="card-name">History</span>
+          <span class="card-desc">
+            Events, civilizations, and change
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
+      <a href="geography.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="humanities"
+        style="--card-color: #ff6b6b;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🌍</span>
+        <div class="card-info">
+          <span class="card-name">Geography</span>
+          <span class="card-desc">
+            Earth, maps, climate, and people
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="philosophy.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="humanities"
+        style="--card-color: #ff6b6b;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🤔</span>
+        <div class="card-info">
+          <span class="card-name">Philosophy</span>
+          <span class="card-desc">
+            Logic, ethics, and critical thinking
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="religion.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="humanities"
+        style="--card-color: #ff6b6b;">
+        <div class="card-glow"></div>
+        <span class="card-icon">☪️</span>
+        <div class="card-info">
+          <span class="card-name">Religious Studies</span>
+          <span class="card-desc">
+            World religions and beliefs
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- =================== -->
+  <!-- LANGUAGES CATEGORY  -->
+  <!-- =================== -->
+  <div class="category-section"
+    data-category="language">
+    <div class="category-header">
+      <span class="c-icon">🗣️</span>
+      <h2 class="cat-language">Languages</h2>
+      <span class="c-count">6 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
       <a href="english.html"
-        class="subject-card fade-up delay-3">
-        <span class="s-icon">📝</span>
-        <h3>English</h3>
-        <p>
-          Writing, grammar, essays,
-          and communication skills.
-        </p>
-        <span class="s-tag">Language</span>
+        class="subject-card-new fade-up"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📝</span>
+        <div class="card-info">
+          <span class="card-name">English</span>
+          <span class="card-desc">
+            Writing, grammar, and literature
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="french.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🇫🇷</span>
+        <div class="card-info">
+          <span class="card-name">French</span>
+          <span class="card-desc">
+            Grammar, vocabulary, and conversation
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="arabic.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🌙</span>
+        <div class="card-info">
+          <span class="card-name">Arabic</span>
+          <span class="card-desc">
+            Script, vocabulary, and grammar
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="spanish.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🇪🇸</span>
+        <div class="card-info">
+          <span class="card-name">Spanish</span>
+          <span class="card-desc">
+            Conversational Spanish made easy
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="#"
+        class="subject-card-new fade-up delay-4"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🇨🇳</span>
+        <div class="card-info">
+          <span class="card-name">Chinese (Mandarin)</span>
+          <span class="card-desc">
+            Characters, tones, and phrases
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="#"
+        class="subject-card-new fade-up delay-5"
+        data-category="language"
+        style="--card-color: #c77dff;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🇩🇪</span>
+        <div class="card-info">
+          <span class="card-name">German</span>
+          <span class="card-desc">
+            Grammar rules and vocabulary
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ================ -->
+  <!-- ARTS CATEGORY    -->
+  <!-- ================ -->
+  <div class="category-section"
+    data-category="arts">
+    <div class="category-header">
+      <span class="c-icon">🎨</span>
+      <h2 class="cat-arts">Arts & Creative</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
+      <a href="arts.html"
+        class="subject-card-new fade-up"
+        data-category="arts"
+        style="--card-color: #ff9a3c;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🎨</span>
+        <div class="card-info">
+          <span class="card-name">Visual Arts</span>
+          <span class="card-desc">
+            Drawing, painting, and design
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="music.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="arts"
+        style="--card-color: #ff9a3c;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🎵</span>
+        <div class="card-info">
+          <span class="card-name">Music</span>
+          <span class="card-desc">
+            Theory, instruments, and rhythm
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="drama.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="arts"
+        style="--card-color: #ff9a3c;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🎭</span>
+        <div class="card-info">
+          <span class="card-name">Drama & Theatre</span>
+          <span class="card-desc">
+            Performance, scripts, and stagecraft
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="#"
+        class="subject-card-new fade-up delay-3"
+        data-category="arts"
+        style="--card-color: #ff9a3c;">
+        <div class="card-glow"></div>
+        <span class="card-icon">✏️</span>
+        <div class="card-info">
+          <span class="card-name">Graphic Design</span>
+          <span class="card-desc">
+            Typography, color, and layout
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- =================== -->
+  <!-- BUSINESS CATEGORY   -->
+  <!-- =================== -->
+  <div class="category-section"
+    data-category="business">
+    <div class="category-header">
+      <span class="c-icon">💰</span>
+      <h2 class="cat-business">Business & Economics</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
+      <a href="economics.html"
+        class="subject-card-new fade-up"
+        data-category="business"
+        style="--card-color: #4cc9f0;">
+        <div class="card-glow"></div>
+        <span class="card-icon">📈</span>
+        <div class="card-info">
+          <span class="card-name">Economics</span>
+          <span class="card-desc">
+            Supply, demand, and markets
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="accounting.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="business"
+        style="--card-color: #4cc9f0;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🧾</span>
+        <div class="card-info">
+          <span class="card-name">Accounting</span>
+          <span class="card-desc">
+            Financial statements and bookkeeping
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty hard">
+              Hard
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="business.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="business"
+        style="--card-color: #4cc9f0;">
+        <div class="card-glow"></div>
+        <span class="card-icon">💼</span>
+        <div class="card-info">
+          <span class="card-name">Business Studies</span>
+          <span class="card-desc">
+            Management, marketing, and strategy
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="entrepreneurship.html"
+        class="subject-card-new fade-up delay-3"
+        data-category="business"
+        style="--card-color: #4cc9f0;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🚀</span>
+        <div class="card-info">
+          <span class="card-name">Entrepreneurship</span>
+          <span class="card-desc">
+            Build your own business and ideas
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ================= -->
+  <!-- HEALTH CATEGORY   -->
+  <!-- ================= -->
+  <div class="category-section"
+    data-category="health">
+    <div class="category-header">
+      <span class="c-icon">🏃</span>
+      <h2 class="cat-health">Health & Wellbeing</h2>
+      <span class="c-count">4 Subjects</span>
+    </div>
+    <div class="subjects-grid">
+
+      <a href="pe.html"
+        class="subject-card-new fade-up"
+        data-category="health"
+        style="--card-color: #f72585;">
+        <div class="card-glow"></div>
+        <span class="card-icon">⚽</span>
+        <div class="card-info">
+          <span class="card-name">Physical Education</span>
+          <span class="card-desc">
+            Sports, fitness, and teamwork
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="health.html"
+        class="subject-card-new fade-up delay-1"
+        data-category="health"
+        style="--card-color: #f72585;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🏥</span>
+        <div class="card-info">
+          <span class="card-name">Health Science</span>
+          <span class="card-desc">
+            Body systems and disease prevention
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
+      </a>
+
+      <a href="psychology.html"
+        class="subject-card-new fade-up delay-2"
+        data-category="health"
+        style="--card-color: #f72585;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🧠</span>
+        <div class="card-info">
+          <span class="card-name">Psychology</span>
+          <span class="card-desc">
+            Mind, behavior, and mental health
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty medium">
+              Medium
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
       <a href="fitness.html"
-        class="subject-card fade-up delay-1">
-        <span class="s-icon">🏋️</span>
-        <h3>Student Fitness</h3>
-        <p>
-          Workouts, nutrition,
-          and training for busy students.
-        </p>
-        <span class="s-tag">Health</span>
-      </a>
-
-      <a href="discipline.html"
-        class="subject-card fade-up delay-2">
-        <span class="s-icon">⏰</span>
-        <h3>Discipline & Focus</h3>
-        <p>
-          Habits, routines,
-          and time management strategies.
-        </p>
-        <span class="s-tag">Mindset</span>
+        class="subject-card-new fade-up delay-3"
+        data-category="health"
+        style="--card-color: #f72585;">
+        <div class="card-glow"></div>
+        <span class="card-icon">🏋️</span>
+        <div class="card-info">
+          <span class="card-name">Student Fitness</span>
+          <span class="card-desc">
+            Workouts and nutrition for students
+          </span>
+          <div class="card-badges">
+            <span class="card-badge badge-difficulty easy">
+              Easy
+            </span>
+          </div>
+        </div>
+        <span class="card-arrow">→</span>
       </a>
 
     </div>
   </div>
 
   <!-- NEWSLETTER -->
-  <div class="newsletter-section fade-up">
+  <div class="newsletter-section fade-up"
+    style="margin: 60px auto; position:relative; z-index:1;">
     <h3>📬 Stay Updated</h3>
     <p>
-      Get new articles and study tips
-      delivered to you every week. Free.
+      New subject guides added every week.
+      Get notified for free.
     </p>
     <form class="newsletter-form">
       <input
@@ -166,39 +995,39 @@
   </div>
 
   <!-- FOOTER -->
-  <footer>
+  <footer style="position:relative; z-index:1;">
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo">⚡ PeakMind</a>
         <p>
           Strong Grades. Strong Body. Strong Discipline.
+          Every subject. Every student. Always free.
         </p>
       </div>
       <div class="footer-links">
-        <h4>Subjects</h4>
+        <h4>Sciences</h4>
         <ul>
-          <li><a href="math.html">Mathematics</a></li>
           <li><a href="physics.html">Physics</a></li>
           <li><a href="chemistry.html">Chemistry</a></li>
           <li><a href="biology.html">Biology</a></li>
-          <li><a href="history.html">History</a></li>
-          <li><a href="english.html">English</a></li>
+          <li><a href="astronomy.html">Astronomy</a></li>
         </ul>
       </div>
       <div class="footer-links">
         <h4>More</h4>
         <ul>
-          <li><a href="fitness.html">Fitness</a></li>
-          <li><a href="discipline.html">Discipline</a></li>
+          <li><a href="math.html">Mathematics</a></li>
+          <li><a href="english.html">English</a></li>
+          <li><a href="history.html">History</a></li>
           <li><a href="about.html">About</a></li>
-          <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
       <p>
         © 2024 <span>PeakMind</span> –
-        Built by <span>[Your Name]</span>
+        Built by <span>[Mohamed Ezzahir]</span> |
+        32 Subjects & Growing
       </p>
     </div>
   </footer>

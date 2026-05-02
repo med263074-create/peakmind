@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>My Profile – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="profile.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li>
+        <a href="#"
+          onclick="PeakMind.logout()"
+          style="color:#ff6b6b;">
+          Logout
+        </a>
+      </li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="profile-page">
+
+    <!-- HEADER -->
+    <div class="profile-header fade-up">
+      <div class="profile-avatar">🎓</div>
+      <div class="profile-info">
+        <div class="profile-name">
+          Hi, <span>[Your Name]</span> 👋
+        </div>
+        <div class="profile-grade">
+          2nd Year High School Student
+        </div>
+        <div class="profile-badges-row">
+          <span class="profile-badge badge-student">
+            🎓 Student
+          </span>
+          <span class="profile-badge badge-active">
+            ⚡ Active
+          </span>
+          <span class="profile-badge badge-streak">
+            🔥 On Fire
+          </span>
+        </div>
+      </div>
+      <div class="profile-stats-row">
+        <div class="profile-stat">
+          <span class="ps-number">0</span>
+          <span class="ps-label">Points</span>
+        </div>
+        <div class="profile-stat">
+          <span class="ps-number">0</span>
+          <span class="ps-label">Day Streak</span>
+        </div>
+        <div class="profile-stat">
+          <span class="ps-number">0</span>
+          <span class="ps-label">Quizzes</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN GRID -->
+    <div class="profile-grid">
+
+      <!-- STREAK -->
+      <div class="profile-card fade-up">
+        <h3>🔥 Study Streak</h3>
+        <div class="streak-display">
+          <span class="streak-fire">🔥</span>
+          <span class="streak-number">0</span>
+          <span class="streak-label">Day Streak</span>
+        </div>
+        <div class="streak-calendar" id="streak-cal">
+        </div>
+      </div>
+
+      <!-- ACHIEVEMENTS -->
+      <div class="profile-card fade-up delay-1">
+        <h3>🏆 Achievements</h3>
+        <div class="achievements-grid">
+          <div class="achievement-item unlocked">
+            <span class="achievement-icon">🌟</span>
+            <span class="achievement-name">
+              First Step
+            </span>
+            <span class="achievement-desc">
+              Joined PeakMind
+            </span>
+            <span class="achievement-new">NEW</span>
+          </div>
+          <div class="achievement-item unlocked">
+            <span class="achievement-icon">📚</span>
+            <span class="achievement-name">
+              Scholar
+            </span>
+            <span class="achievement-desc">
+              Read 5 articles
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">🔥</span>
+            <span class="achievement-name">
+              On Fire
+            </span>
+            <span class="achievement-desc">
+              7 day streak
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">🧠</span>
+            <span class="achievement-name">
+              Quiz Master
+            </span>
+            <span class="achievement-desc">
+              10 quizzes done
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">🏆</span>
+            <span class="achievement-name">
+              Champion
+            </span>
+            <span class="achievement-desc">
+              Reach 1000 points
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">⚡</span>
+            <span class="achievement-name">
+              Speed Runner
+            </span>
+            <span class="achievement-desc">
+              Perfect quiz score
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">🌍</span>
+            <span class="achievement-name">
+              Explorer
+            </span>
+            <span class="achievement-desc">
+              Study all subjects
+            </span>
+          </div>
+          <div class="achievement-item locked">
+            <span class="achievement-icon">💎</span>
+            <span class="achievement-name">
+              Diamond
+            </span>
+            <span class="achievement-desc">
+              30 day streak
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- GRADE CALCULATOR -->
+      <div class="profile-card profile-full fade-up">
+        <h3>📊 Grade Calculator</h3>
+        <div class="grade-calculator"></div>
+        <div class="gpa-display">
+          <span class="gpa-number">0.0</span>
+          <span class="gpa-grade" style="
+            font-size:24px;
+            color:#888;
+            display:block;
+            margin-bottom:5px;">
+          </span>
+          <span class="gpa-label">
+            Overall Average
+          </span>
+        </div>
+      </div>
+
+      <!-- GOALS -->
+      <div class="profile-card profile-full fade-up">
+        <h3>🎯 My Goals</h3>
+        <div class="goals-list"></div>
+        <form class="add-goal-form">
+          <input
+            type="text"
+            class="add-goal-input"
+            placeholder="Add a new goal..."
+          />
+          <button type="submit" class="add-goal-btn">
+            + Add Goal
+          </button>
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

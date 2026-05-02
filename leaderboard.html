@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Leaderboard – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="tools.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="tools.html">Tools</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="search-box">
+    <input type="text" class="search-input"
+      placeholder="Search PeakMind..."/>
+    <div class="search-results"></div>
+  </div>
+
+  <div class="leaderboard-page">
+
+    <h1 class="fade-up">🏆 Leaderboard</h1>
+    <p class="leaderboard-sub fade-up">
+      Top students on PeakMind.
+      Complete quizzes to earn points and rank up.
+    </p>
+
+    <!-- TOP 3 -->
+    <div class="top-three fade-up">
+
+      <div class="top-student second">
+        <span class="student-rank">🥈</span>
+        <div class="student-avatar">🧑</div>
+        <div class="student-name">Sarah M.</div>
+        <div class="student-points">2,840 pts</div>
+      </div>
+
+      <div class="top-student first">
+        <span class="student-rank">🥇</span>
+        <div class="student-avatar">👑</div>
+        <div class="student-name">[Your Name]</div>
+        <div class="student-points">3,250 pts</div>
+      </div>
+
+      <div class="top-student third">
+        <span class="student-rank">🥉</span>
+        <div class="student-avatar">👦</div>
+        <div class="student-name">Ahmed K.</div>
+        <div class="student-points">2,100 pts</div>
+      </div>
+
+    </div>
+
+    <!-- FULL LIST -->
+    <div class="leaderboard-list fade-up">
+
+      <div class="lb-item you">
+        <span class="lb-rank">1</span>
+        <div class="lb-avatar">👑</div>
+        <div class="lb-info">
+          <div class="lb-name">
+            [Your Name] (You)
+          </div>
+          <div class="lb-detail">
+            32 subjects • 45 quizzes completed
+          </div>
+        </div>
+        <span class="lb-badge gold">🥇 Gold</span>
+        <span class="lb-points">3,250</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">2</span>
+        <div class="lb-avatar">🧑</div>
+        <div class="lb-info">
+          <div class="lb-name">Sarah M.</div>
+          <div class="lb-detail">
+            28 subjects • 38 quizzes
+          </div>
+        </div>
+        <span class="lb-badge silver">🥈 Silver</span>
+        <span class="lb-points">2,840</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">3</span>
+        <div class="lb-avatar">👦</div>
+        <div class="lb-info">
+          <div class="lb-name">Ahmed K.</div>
+          <div class="lb-detail">
+            25 subjects • 30 quizzes
+          </div>
+        </div>
+        <span class="lb-badge bronze">🥉 Bronze</span>
+        <span class="lb-points">2,100</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">4</span>
+        <div class="lb-avatar">👧</div>
+        <div class="lb-info">
+          <div class="lb-name">Maria L.</div>
+          <div class="lb-detail">
+            20 subjects • 25 quizzes
+          </div>
+        </div>
+        <span class="lb-points">1,850</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">5</span>
+        <div class="lb-avatar">🧒</div>
+        <div class="lb-info">
+          <div class="lb-name">James T.</div>
+          <div class="lb-detail">
+            18 subjects • 20 quizzes
+          </div>
+        </div>
+        <span class="lb-points">1,600</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">6</span>
+        <div class="lb-avatar">👩</div>
+        <div class="lb-info">
+          <div class="lb-name">Fatima R.</div>
+          <div class="lb-detail">
+            15 subjects • 18 quizzes
+          </div>
+        </div>
+        <span class="lb-points">1,420</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">7</span>
+        <div class="lb-avatar">👨</div>
+        <div class="lb-info">
+          <div class="lb-name">David K.</div>
+          <div class="lb-detail">
+            12 subjects • 15 quizzes
+          </div>
+        </div>
+        <span class="lb-points">1,200</span>
+      </div>
+
+      <div class="lb-item">
+        <span class="lb-rank">8</span>
+        <div class="lb-avatar">🧑</div>
+        <div class="lb-info">
+          <div class="lb-name">Lena S.</div>
+          <div class="lb-detail">
+            10 subjects • 12 quizzes
+          </div>
+        </div>
+        <span class="lb-points">980</span>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Tools</h4>
+        <ul>
+          <li><a href="timer.html">Study Timer</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="flashcards.html">Flashcards</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="planner.html">Planner</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="subjects.html">Subjects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <span>PeakMind</span> –
+      Built by <span>[Your Name]</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

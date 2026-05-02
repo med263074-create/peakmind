@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0"/>
+  <title>Calculus – PeakMind</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="animations.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="index.html" class="logo">⚡ PeakMind</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="subjects.html">Subjects</a></li>
+      <li><a href="fitness.html">Fitness</a></li>
+      <li><a href="discipline.html">Discipline</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:15px;">
+      <button class="search-toggle">🔍</button>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- SEARCH BOX -->
+  <div class="search-box">
+    <input
+      type="text"
+      class="search-input"
+      placeholder="Search PeakMind..."
+    />
+    <div class="search-results"></div>
+  </div>
+
+  <!-- HERO -->
+  <div class="subject-hero">
+    <span class="s-big-icon">∫</span>
+    <h1>Calculus</h1>
+    <p>
+      Master derivatives, integrals, and limits.
+      The language of change and motion.
+    </p>
+    <div class="article-meta"
+      style="justify-content:center;">
+      <span class="article-tag">Mathematics</span>
+      <span class="reading-time"></span>
+      <span class="article-date">2024 | By [Your Name]</span>
+    </div>
+  </div>
+
+  <!-- ARTICLE -->
+  <div class="article">
+
+    <h2 class="fade-up">
+      How to Understand Calculus Without Fear
+    </h2>
+
+    <p class="fade-up">
+      Calculus is the mathematics of change and motion.
+      It was invented by Newton and Leibniz
+      to describe how things move and change.
+      Despite its reputation as the hardest subject,
+      calculus has a beautiful logic to it
+      that anyone can understand
+      with the right approach.
+    </p>
+
+    <div class="tip-box fade-up">
+      <p>
+        💡 "Calculus is not hard.
+        It is just misunderstood.
+        Take it one concept at a time."
+      </p>
+    </div>
+
+    <h3 class="fade-up">Part 1: Limits</h3>
+    <p class="fade-up">
+      A limit describes what value a function
+      approaches as the input gets closer
+      to a specific value.
+      Limits are the foundation of all calculus.
+    </p>
+
+    <ul class="fade-up">
+      <li>
+        Written as: lim(x→a) f(x) = L
+      </li>
+      <li>
+        Means: as x gets closer to a,
+        f(x) gets closer to L
+      </li>
+      <li>
+        Example: lim(x→2) of x² = 4
+      </li>
+      <li>
+        Limits can exist even if the function
+        is not defined at that point
+      </li>
+    </ul>
+
+    <h3 class="fade-up">Part 2: Derivatives</h3>
+    <p class="fade-up">
+      A derivative measures how fast something changes.
+      It is the slope of a curve at any given point.
+      Think of it as the instantaneous speed
+      of a moving object.
+    </p>
+
+    <ul class="fade-up">
+      <li>
+        Written as: f'(x) or dy/dx
+      </li>
+      <li>
+        Power Rule: d/dx of xⁿ = nxⁿ⁻¹
+      </li>
+      <li>
+        Constant Rule: d/dx of a constant = 0
+      </li>
+      <li>
+        Sum Rule: d/dx(f+g) = f' + g'
+      </li>
+      <li>
+        Product Rule: d/dx(fg) = f'g + fg'
+      </li>
+      <li>
+        Chain Rule: d/dx(f(g(x))) = f'(g(x)) × g'(x)
+      </li>
+    </ul>
+
+    <div class="tip-box fade-up">
+      <p>
+        💡 Example using Power Rule:
+        d/dx of x³ = 3x²
+        d/dx of x⁵ = 5x⁴
+        d/dx of x = 1
+      </p>
+    </div>
+
+    <h3 class="fade-up">Part 3: Integration</h3>
+    <p class="fade-up">
+      Integration is the opposite of differentiation.
+      It finds the area under a curve.
+      Think of it as adding up infinitely many
+      tiny pieces to find a total.
+    </p>
+
+    <ul class="fade-up">
+      <li>
+        Written as: ∫f(x)dx
+      </li>
+      <li>
+        Power Rule for Integration:
+        ∫xⁿdx = xⁿ⁺¹/(n+1) + C
+      </li>
+      <li>
+        Always add the constant C
+        for indefinite integrals
+      </li>
+      <li>
+        Definite integral has upper
+        and lower limits
+      </li>
+      <li>
+        Definite integral gives a specific number
+        representing area
+      </li>
+    </ul>
+
+    <h3 class="fade-up">
+      Key Calculus Formulas to Memorize
+    </h3>
+
+    <ul class="fade-up">
+      <li>d/dx(sin x) = cos x</li>
+      <li>d/dx(cos x) = -sin x</li>
+      <li>d/dx(eˣ) = eˣ</li>
+      <li>d/dx(ln x) = 1/x</li>
+      <li>∫sin x dx = -cos x + C</li>
+      <li>∫cos x dx = sin x + C</li>
+      <li>∫eˣ dx = eˣ + C</li>
+      <li>∫(1/x) dx = ln|x| + C</li>
+    </ul>
+
+    <h2 class="fade-up" style="margin-top:70px;">
+      How to Study Calculus Effectively
+    </h2>
+
+    <h3 class="fade-up">Step 1: Master Algebra First</h3>
+    <p class="fade-up">
+      Calculus requires strong algebra skills.
+      Before starting calculus, make sure you can
+      confidently work with fractions, exponents,
+      factoring, and functions.
+    </p>
+
+    <h3 class="fade-up">Step 2: Understand Not Memorize</h3>
+    <p class="fade-up">
+      Calculus has many formulas but few rules.
+      Understanding WHERE a formula comes from
+      is more important than memorizing it.
+      Derive formulas yourself when possible.
+    </p>
+
+    <h3 class="fade-up">Step 3: Practice Daily</h3>
+    <ul class="fade-up">
+      <li>Do at least 10 problems per day</li>
+      <li>Start with simple examples</li>
+      <li>Increase difficulty gradually</li>
+      <li>Review mistakes immediately</li>
+      <li>Teach concepts to others</li>
+    </ul>
+
+    <div class="success-box fade-up">
+      <p>
+        ✅ Calculus mastery tip:
+        If you truly understand limits,
+        derivatives and integrals become
+        much easier. Start there.
+      </p>
+    </div>
+
+    <div class="tip-box fade-up">
+      <p>
+        💡 "Calculus is the most powerful
+        weapon of thought yet devised
+        by the wit of man." – W.B. Smith
+      </p>
+    </div>
+
+  </div>
+
+  <!-- MORE ARTICLES -->
+  <div class="more-articles">
+    <h2>More Subjects</h2>
+    <div class="articles-grid">
+      <a href="math.html" class="article-card fade-up">
+        <span class="a-icon">📐</span>
+        <h3>Pure Mathematics</h3>
+        <p>Algebra and equations.</p>
+      </a>
+      <a href="statistics.html"
+        class="article-card fade-up delay-1">
+        <span class="a-icon">📊</span>
+        <h3>Statistics</h3>
+        <p>Data and probability.</p>
+      </a>
+      <a href="physics.html"
+        class="article-card fade-up delay-2">
+        <span class="a-icon">⚛️</span>
+        <h3>Physics</h3>
+        <p>Motion and energy.</p>
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">⚡ PeakMind</a>
+        <p>Strong Grades. Strong Body. Strong Discipline.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Subjects</h4>
+        <ul>
+          <li><a href="math.html">Mathematics</a></li>
+          <li><a href="statistics.html">Statistics</a></li>
+          <li><a href="calculus.html">Calculus</a></li>
+          <li><a href="geometry.html">Geometry</a></li>
+          <li><a href="physics.html">Physics</a></li>
+          <li><a href="chemistry.html">Chemistry</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>More</h4>
+        <ul>
+          <li><a href="fitness.html">Fitness</a></li>
+          <li><a href="discipline.html">Discipline</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>
+        © 2024 <span>PeakMind</span> –
+        Built by <span>[Your Name]</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
